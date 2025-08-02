@@ -1,7 +1,5 @@
 # Sentiment-Analysis
 
-# Enhanced Sentiment Analyzer
-
 A sleek and interactive desktop application built with Python and Tkinter that analyzes the sentiment of user-input text using **TextBlob**. Whether you're feeling 😊, 😠, or 😐 — this tool detects it with flair and provides a polarity score to quantify emotional tone.
 
 ## Features
