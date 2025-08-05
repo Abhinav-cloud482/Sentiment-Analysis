@@ -94,9 +94,8 @@ Switch between light and dark modes with a single click for a more comfortable v
 ## License
 This project is open-source and free to use under the MIT License.
 
-Made with ❤️ and Python.
-
-
+## Author
+Abhinav Dixit
 
 
 
